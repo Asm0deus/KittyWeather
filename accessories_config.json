@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "items": [
     {
       "itemId": "hat_h001",
@@ -266,6 +266,54 @@
       }
     },
 	{
+      "itemId": "glass_gl017",
+      "poses": {
+        "sleep_base":  { "position": [-39.5, -23.8], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-85.2, 30.7], "scale": 0.8, "rotation": 0 },
+        "sit_fire":    { "position": [56.63, 82.4], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-56.26, 83.67], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-68.7, 66.5], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-116.7, -34.5], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "glass_gl018",
+      "poses": {
+        "sleep_base":  { "position": [-44.9, -14.4], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-72.4, 28.2], "scale": 0.8, "rotation": 0 },
+        "sit_fire":    { "position": [57, 95.72], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-56.07, 95.88], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-64.4, 77], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-115, -21.8], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "glass_gl019",
+      "poses": {
+        "sleep_base":  { "position": [-41.3, -12.1], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-74.1, 29.1], "scale": 0.8, "rotation": 0 },
+        "sit_fire":    { "position": [50.1, 99.9], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-50.3, 99.3], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-71, 76.7], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-117.3, -20], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "glass_gl020",
+      "poses": {
+        "sleep_base":  { "position": [-38.1, -23.1], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-72.4, 14.9], "scale": 0.8, "rotation": 0 },
+        "sit_fire":    { "position": [55.5, 87], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-55.38, 88], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-66.9, 68.5], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-104.8, -22.5], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "glass_gl021",
+      "poses": {
+        "sleep_base":  { "position": [-37.4, -18.2], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-75.1, 18.3], "scale": 0.8, "rotation": 0 },
+        "sit_fire":    { "position": [55.5, 87], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-55.38, 88], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-69.1, 68.9], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-106.6, -26.1], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "glass_gl022",
+      "poses": {
+        "sleep_base":  { "position": [-36.9, -23.4], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-75.2, 19.8], "scale": 0.8, "rotation": 0 },
+        "sit_fire":    { "position": [52.62, 85.38], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-52.58, 85.51], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-68.1, 68.4], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-104.5, -23.8], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
       "itemId": "collar_ch001",
       "poses": {
         "sleep_base":  { "position": [-31.7, -5.6], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-61.5, -14.3], "scale": 0.8,  "rotation": 0 },
@@ -500,9 +548,49 @@
 	{
       "itemId": "collar_ch036",
       "poses": {
-        "sleep_base":  { "position": [-60.5,21], "scale": 0.85,  "rotation": 0 }, "lay_window":  { "position": [-59.8, -15.4], "scale": 0.9,  "rotation": 0 },
-        "sit_fire":    { "position": [24.4, 48.6], "scale": 0.85, "rotation": 0 }, "sit_window":  { "position": [-23.4, 49.1], "scale": 0.85,  "rotation": 0 },
-        "sleep_fire":  { "position": [-43.2, 61.8], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-67.4, -31.7], "scale": 0.85, "rotation": 0 }
+        "sleep_base":  { "position": [-60.5,21], "scale": 0,  "rotation": 0 }, "lay_window":  { "position": [-70.7, -21.4], "scale": 0.8,  "rotation": 0 },
+        "sit_fire":    { "position": [21.8, 48.4], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-19.9, 49.3], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-42.8, 63.7], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-67.4, -26.5], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "collar_ch037",
+      "poses": {
+        "sleep_base":  { "position": [-60.5,21], "scale": 0,  "rotation": 0 }, "lay_window":  { "position": [-64.2, -21.4], "scale": 0.8,  "rotation": 0 },
+        "sit_fire":    { "position": [25.6, 41.9], "scale": 0.9, "rotation": 0 }, "sit_window":  { "position": [-27.5, 42.5], "scale": 0.9,  "rotation": 0 },
+        "sleep_fire":  { "position": [-48.6, 60.4], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-67.4, -26.5], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "collar_ch038",
+      "poses": {
+        "sleep_base":  { "position": [-60.5,21], "scale": 0,  "rotation": 0 }, "lay_window":  { "position": [-64.2, -21.4], "scale": 0.8,  "rotation": 0 },
+        "sit_fire":    { "position": [25.6, 41.9], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-26.5, 44.2], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-58.4, 51.7], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-69.1, -23.9], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "collar_ch039",
+      "poses": {
+        "sleep_base":  { "position": [-40.4,-26.1], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-69.7, -19.5], "scale": 0.8,  "rotation": 0 },
+        "sit_fire":    { "position": [22, 50.3], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-22.6, 52.2], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-58, 62.9], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-83.7, -26.9], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "collar_ch040",
+      "poses": {
+        "sleep_base":  { "position": [-60.5,21], "scale": 0,  "rotation": 0 }, "lay_window":  { "position": [-66.6, -24.9], "scale": 0.8,  "rotation": 0 },
+        "sit_fire":    { "position": [26.9, 42.8], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-27.2, 43], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-59.5, 50.9], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-71, -29.2], "scale": 0.8, "rotation": 0 }
+      }
+    },
+	{
+      "itemId": "collar_ch041",
+      "poses": {
+        "sleep_base":  { "position": [-43.5,-18.7], "scale": 0.8,  "rotation": 0 }, "lay_window":  { "position": [-60.4, -37.5], "scale": 0.8,  "rotation": 0 },
+        "sit_fire":    { "position": [22.5, 47.7], "scale": 0.8, "rotation": 0 }, "sit_window":  { "position": [-22.7, 49.9], "scale": 0.8,  "rotation": 0 },
+        "sleep_fire":  { "position": [-51.3, 59.2], "scale": 0.8, "rotation": 0 }, "sleep_lay":   { "position": [-72.1, -26], "scale": 0.8, "rotation": 0 }
       }
     }
   ]
